@@ -1,9 +1,9 @@
 import os
 
 RECIPE = (
-    "Simmer pork bones 6 hours, season 350ml broth with 30ml soy tare and "
-    "black-garlic oil, boil alkaline noodles 90 seconds, top with chashu, "
-    "ajitama, scallions and nori, and torch the chashu fat last."
+    "Simmer pork bones 6h for tonkotsu, whisk 30ml soy tare and black-garlic "
+    "oil into 350ml broth, boil alkaline noodles 90 seconds, top with torched "
+    "chashu, ajitama, scallions and nori, and warm the bowl."
 )
 
 os.makedirs("/output", exist_ok=True)
