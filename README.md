@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/wenmingyang-james/perfect-ramen-one-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/wenmingyang-james/perfect-ramen-one-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
 
-A one-line ramen recipe: long-simmered pork broth, soy tare, black-garlic oil, 90-second alkaline noodles, and torched chashu fat.
+A one-line ramen recipe: long-simmered tonkotsu, soy tare, black-garlic oil, 90-second alkaline noodles, torched chashu, and a warmed bowl.
 
 ## Run it
 
